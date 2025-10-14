@@ -1,5 +1,7 @@
 # CoDeGraph
 
+🎉 We are pleased to share that our paper on CoDeGraph has been accepted for publication in TMLR! 😄 Read the accepted version on OpenReview: https://openreview.net/forum?id=o2MRb5QZ34
+
 Source code for the paper *On the Problem of Consistent Anomalies in Zero-Shot Industrial Anomaly Detection*.
 ## Introduction
 

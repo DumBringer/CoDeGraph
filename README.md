@@ -114,6 +114,22 @@ python run_benchmark.py --configs configs/seiko.yaml --class-names "metal_nut,bo
 - **Outputs**: Metrics table for image-level (RsCIN) and pixel-level anomaly detection.
 - **Config**: Same as above; `--class-names` for multiple classes.
 
+## Citation
+
+If you build on this work, please cite our paper:
+
+```
+@article{gia2025on,
+title={On the Problem of Consistent Anomalies in Zero-Shot Industrial Anomaly Detection},
+author={Tai Le Gia and Jaehyun Ahn},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2025},
+url={https://openreview.net/forum?id=o2MRb5QZ34},
+note={}
+}
+```
+
 ## License & Contact
 
 - **License**: MIT
